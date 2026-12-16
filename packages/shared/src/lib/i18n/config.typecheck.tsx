@@ -14,8 +14,8 @@
 // the platform and its apps rely on.
 import type { Locale, LocaleRegistry } from './config'
 
-// 1. Unaugmented, `Locale` is still the exact five-member union.
-type Expected = 'en' | 'pl' | 'es' | 'de' | 'ko'
+// 1. Unaugmented, `Locale` is still the exact six-member union.
+type Expected = 'en' | 'pl' | 'es' | 'de' | 'ko' | 'zh-cn'
 type MutuallyAssignable<A, B> = [A] extends [B] ? ([B] extends [A] ? true : false) : false
 const localeUnionIsUnchanged: MutuallyAssignable<Locale, Expected> = true
 
@@ -24,7 +24,7 @@ const localeUnionIsUnchanged: MutuallyAssignable<Locale, Expected> = true
 const localeIsNotWidenedToString: MutuallyAssignable<Locale, string> = false
 
 // 3. Every shipped code is assignable.
-const shipped: Locale[] = ['en', 'pl', 'es', 'de', 'ko']
+const shipped: Locale[] = ['en', 'pl', 'es', 'de', 'ko', 'zh-cn']
 
 // 4. A code nobody registered is still rejected.
 // @ts-expect-error 'cs' is not a member of Locale until an app augments LocaleRegistry
@@ -38,6 +38,7 @@ const exhaustiveLabels: Record<Locale, string> = {
   es: 'Español',
   de: 'Deutsch',
   ko: '한국어',
+  'zh-cn': '简体中文',
 }
 
 // @ts-expect-error a Record<Locale, …> missing `ko` must stay an error

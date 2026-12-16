@@ -10,7 +10,7 @@ import { Label } from '@open-mercato/ui/primitives/label'
 import { SwitchableMarkdownInput } from '@open-mercato/ui/backend/inputs'
 import type { LegalDocumentLocalesMap } from '../data/entities'
 
-const AVAILABLE_LOCALES = ['en', 'pl', 'de', 'es', 'ko'] as const
+const AVAILABLE_LOCALES = ['en', 'pl', 'de', 'es', 'ko', 'zh-cn'] as const
 
 type LegalDocumentLocaleTabsProps = {
   locales: LegalDocumentLocalesMap

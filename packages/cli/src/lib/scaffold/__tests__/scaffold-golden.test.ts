@@ -53,6 +53,7 @@ describe('scaffold golden files', () => {
       'i18n/es.json',
       'i18n/ko.json',
       'i18n/pl.json',
+      'i18n/zh-cn.json',
       'index.ts',
       'setup.ts',
     ])
@@ -67,6 +68,7 @@ describe('scaffold golden files', () => {
     expect(tree.get('i18n/es.json')).toBe(tree.get('i18n/en.json'))
     expect(tree.get('i18n/de.json')).toBe(tree.get('i18n/en.json'))
     expect(tree.get('i18n/ko.json')).toBe(tree.get('i18n/en.json'))
+    expect(tree.get('i18n/zh-cn.json')).toBe(tree.get('i18n/en.json'))
     expect(run.output).toContain('needs translation')
   })
 

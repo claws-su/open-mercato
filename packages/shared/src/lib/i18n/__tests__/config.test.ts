@@ -2,7 +2,7 @@ import { defaultLocale, locales, type Locale } from '../config'
 
 describe('supported application locales', () => {
   it('registers Korean without changing the default locale', () => {
-    expect(locales).toEqual<Locale[]>(['en', 'pl', 'es', 'de', 'ko'])
+    expect(locales).toEqual<Locale[]>(['en', 'pl', 'es', 'de', 'ko', 'zh-cn'])
     expect(defaultLocale).toBe('en')
   })
 })

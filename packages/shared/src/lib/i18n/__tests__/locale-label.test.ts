@@ -40,6 +40,7 @@ describe('resolveLocaleLabel', () => {
       ['es', 'Español'],
       ['pl', 'Polski'],
       ['ko', '한국어'],
+      ['zh-cn', '简体中文'],
     ])('renders %s as the endonym %s', (locale, expected) => {
       expect(resolveLocaleLabel(locale)).toBe(expected)
     })
@@ -53,6 +54,7 @@ describe('resolveLocaleLabel', () => {
       ['es', 'common.languages.spanish', 'Español'],
       ['de', 'common.languages.german', 'Deutsch'],
       ['ko', 'common.languages.korean', '한국어'],
+      ['zh-cn', 'common.languages.chinese', '简体中文'],
     ])('asks for %s via %s and falls back to %s', (locale, key, fallback) => {
       const seen: string[] = []
       const t = ((k: string, f?: unknown) => {

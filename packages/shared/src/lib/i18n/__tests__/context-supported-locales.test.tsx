@@ -27,13 +27,13 @@ describe('useSupportedLocales', () => {
   it('falls back to the shipped set when the provider is given no prop', () => {
     // Every existing test mounts `<I18nProvider locale dict />` with no
     // `supportedLocales`; that must keep working and keep today's list.
-    expect(render({ locale: 'en', dict: {} })).toContain('en,pl,es,de,ko')
+    expect(render({ locale: 'en', dict: {} })).toContain('en,pl,es,de,ko,zh-cn')
   })
 
   it('reflects locales the app registered at runtime', () => {
     registerLocales(['cs'])
 
-    expect(render({ locale: 'en', dict: {} })).toContain('en,pl,es,de,ko,cs')
+    expect(render({ locale: 'en', dict: {} })).toContain('en,pl,es,de,ko,zh-cn,cs')
   })
 
   it('prefers the server-resolved prop over the process-local registry', () => {
@@ -62,7 +62,7 @@ describe('useSupportedLocales', () => {
   })
 
   it('returns the shipped set outside any provider', () => {
-    expect(renderToStaticMarkup(React.createElement(LocaleList))).toContain('en,pl,es,de,ko')
+    expect(renderToStaticMarkup(React.createElement(LocaleList))).toContain('en,pl,es,de,ko,zh-cn')
   })
 
   it('inherits the served set from an enclosing provider when the prop is omitted', () => {

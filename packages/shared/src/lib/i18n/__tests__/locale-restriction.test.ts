@@ -35,7 +35,7 @@ import {
 } from '../locale-registry'
 import { detectLocale, restrictLocales as restrictLocalesFromServer } from '../server'
 
-const SHIPPED = ['en', 'pl', 'es', 'de', 'ko']
+const SHIPPED = ['en', 'pl', 'es', 'de', 'ko', 'zh-cn']
 
 describe('restrictLocales', () => {
   beforeEach(() => {
