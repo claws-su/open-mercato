@@ -1,7 +1,7 @@
 {
-  "channel_resend.credentials.apiKey.helpText": "Resend API key used for outbound transactional email.",
-  "channel_resend.credentials.apiKey.label": "API key",
-  "channel_resend.credentials.fromAddress.helpText": "Verified sender address or domain identity in Resend.",
-  "channel_resend.credentials.fromAddress.label": "From address",
+  "channel_resend.credentials.apiKey.helpText": "重新发送用于出站交易电子邮件的 API 密钥。",
+  "channel_resend.credentials.apiKey.label": "API 密钥",
+  "channel_resend.credentials.fromAddress.helpText": "已验证重新发送中的发件人地址或域身份。",
+  "channel_resend.credentials.fromAddress.label": "发件人地址",
   "channel_resend.credentials.fromAddress.placeholder": "no-reply@example.com"
 }

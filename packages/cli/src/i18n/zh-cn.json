@@ -1,9 +1,9 @@
 {
-  "cli.init.errors.concurrentInitialization": "Another initialization already started for this database. Check its result before retrying.",
-  "cli.init.errors.incompleteInitialization": "Initialization has started but has not completed for {database}. Check the prior initialization logs. Use --reinstall only if you intend to erase the database and start over.",
-  "cli.init.errors.initializationStateMissing": "Could not record completion for this initialization attempt. Check the database and initialization logs before retrying.",
-  "cli.init.errors.superadminPasswordPolicy": "Production superadmin password does not meet the configured password policy. Password-policy bypass flags apply only outside production.",
-  "cli.init.errors.superadminPasswordRequired": "Production initialization requires a unique superadmin password via OM_INIT_SUPERADMIN_PASSWORD or --password; built-in placeholders are not allowed.",
-  "cli.init.messages.interruptedAttemptCleared": "♻️  Cleared an interrupted initialization attempt that had not created any users.",
-  "cli.init.messages.standaloneDevSuperadminConfig": "Before running yarn dev, set {variables} in the app's .env to match the superadmin account you just initialized."
+  "cli.init.errors.concurrentInitialization": "该数据库的另一个初始化已经开始。重试之前检查其结果。",
+  "cli.init.errors.incompleteInitialization": "{database} 的初始化已开始但尚未完成。检查之前的初始化日志。仅当您打算删除数据库并重新开始时才使用 --reinstall。",
+  "cli.init.errors.initializationStateMissing": "无法记录此初始化尝试的完成情况。重试之前检查数据库和初始化日志。",
+  "cli.init.errors.superadminPasswordPolicy": "生产超级管理员密码不符合配置的密码策略。密码策略绕过标志仅适用于外部生产。",
+  "cli.init.errors.superadminPasswordRequired": "生产初始化需要通过 OM_INIT_SUPERADMIN_PASSWORD 或 --password 提供唯一的超级管理员密码；不允许使用内置占位符。",
+  "cli.init.messages.interruptedAttemptCleared": "♻️ 清除了未创建任何用户的中断初始化尝试。",
+  "cli.init.messages.standaloneDevSuperadminConfig": "在运行yarn dev之前，在应用程序的.env中设置{variables}以匹配您刚刚初始化的超级管理员帐户。"
 }

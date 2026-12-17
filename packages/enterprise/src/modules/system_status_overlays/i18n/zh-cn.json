@@ -1,8 +1,8 @@
 {
-  "system_status_overlays.enterpriseInfo.description": "This environment is running the Enterprise edition.",
-  "system_status_overlays.enterpriseInfo.editionBadge": "Enterprise",
-  "system_status_overlays.enterpriseInfo.editionLabel": "Edition",
-  "system_status_overlays.enterpriseInfo.editionValue": "Enterprise",
-  "system_status_overlays.enterpriseInfo.title": "Edition and version",
-  "system_status_overlays.enterpriseInfo.versionLabel": "Version"
+  "system_status_overlays.enterpriseInfo.description": "此环境运行的是企业版。",
+  "system_status_overlays.enterpriseInfo.editionBadge": "企业",
+  "system_status_overlays.enterpriseInfo.editionLabel": "版本",
+  "system_status_overlays.enterpriseInfo.editionValue": "企业",
+  "system_status_overlays.enterpriseInfo.title": "版本与版本",
+  "system_status_overlays.enterpriseInfo.versionLabel": "版本"
 }

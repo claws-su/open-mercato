@@ -1,13 +1,13 @@
 {
-  "channel_apns.credentials.bundleId.helpText": "The app bundle id, used as the APNs topic.",
-  "channel_apns.credentials.bundleId.label": "App Bundle ID",
+  "channel_apns.credentials.bundleId.helpText": "应用程序包 ID，用作 APNs 主题。",
+  "channel_apns.credentials.bundleId.label": "应用程序包 ID",
   "channel_apns.credentials.bundleId.placeholder": "com.example.app",
-  "channel_apns.credentials.keyId.helpText": "The 10-character identifier of the APNs key (from the key filename / Apple Developer portal).",
-  "channel_apns.credentials.keyId.label": "Key ID",
-  "channel_apns.credentials.p8Key.helpText": "Apple Developer -> Keys -> create an APNs key, download the .p8, and paste its contents here. Stored encrypted at rest.",
-  "channel_apns.credentials.p8Key.label": "APNs Auth Key (.p8)",
-  "channel_apns.credentials.production.helpText": "Leave off for the sandbox host during development.",
-  "channel_apns.credentials.production.label": "Production (use production APNs host)",
-  "channel_apns.credentials.teamId.helpText": "Your 10-character Apple Developer Team ID.",
-  "channel_apns.credentials.teamId.label": "Apple Team ID"
+  "channel_apns.credentials.keyId.helpText": "APNs 密钥的 10 个字符标识符（来自密钥文件名/Apple 开发人员门户）。",
+  "channel_apns.credentials.keyId.label": "钥匙编号",
+  "channel_apns.credentials.p8Key.helpText": "Apple Developer -> Keys -> 创建 APNs 密钥，下载 .p8，并将其内容粘贴到此处。静态时加密存储。",
+  "channel_apns.credentials.p8Key.label": "APNs 身份验证密钥 (.p8)",
+  "channel_apns.credentials.production.helpText": "在开发过程中保留沙盒主机。",
+  "channel_apns.credentials.production.label": "生产（使用生产 APNs 主机）",
+  "channel_apns.credentials.teamId.helpText": "您的 10 个字符的 Apple 开发团队 ID。",
+  "channel_apns.credentials.teamId.label": "苹果团队 ID"
 }

@@ -1,6 +1,6 @@
 {
-  "channel_fcm.credentials.appName.helpText": "Optional label for the Firebase app instance. Leave blank to auto-derive.",
-  "channel_fcm.credentials.appName.label": "App Name (optional)",
-  "channel_fcm.credentials.serviceAccountJson.helpText": "Firebase Console -> Project Settings -> Service Accounts -> Generate New Private Key. Paste the full JSON. Stored encrypted at rest.",
-  "channel_fcm.credentials.serviceAccountJson.label": "Service Account JSON"
+  "channel_fcm.credentials.appName.helpText": "Firebase 应用实例的可选标签。留空以自动导出。",
+  "channel_fcm.credentials.appName.label": "应用程序名称（可选）",
+  "channel_fcm.credentials.serviceAccountJson.helpText": "Firebase 控制台 -> 项目设置 -> 服务帐户 -> 生成新的私钥。粘贴完整的 JSON。静态时加密存储。",
+  "channel_fcm.credentials.serviceAccountJson.label": "服务帐户 JSON"
 }

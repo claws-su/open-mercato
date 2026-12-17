@@ -1,10 +1,10 @@
 {
-  "channel_ses.credentials.configurationSetName.helpText": "Optional SES configuration set name.",
-  "channel_ses.credentials.configurationSetName.label": "Configuration set",
-  "channel_ses.credentials.fromAddress.helpText": "Verified SES sender address or domain identity.",
-  "channel_ses.credentials.fromAddress.label": "From address",
+  "channel_ses.credentials.configurationSetName.helpText": "可选 SES 配置集名称。",
+  "channel_ses.credentials.configurationSetName.label": "配置集",
+  "channel_ses.credentials.fromAddress.helpText": "已验证的 SES 发件人地址或域身份。",
+  "channel_ses.credentials.fromAddress.label": "发件人地址",
   "channel_ses.credentials.fromAddress.placeholder": "no-reply@example.com",
-  "channel_ses.credentials.region.helpText": "SES region used for this tenant connection.",
-  "channel_ses.credentials.region.label": "AWS region",
-  "channel_ses.credentials.region.placeholder": "eu-west-2"
+  "channel_ses.credentials.region.helpText": "用于此租户连接的 SES 区域。",
+  "channel_ses.credentials.region.label": "AWS 区域",
+  "channel_ses.credentials.region.placeholder": "欧盟-西-2"
 }

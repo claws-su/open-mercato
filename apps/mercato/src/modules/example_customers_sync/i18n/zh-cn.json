@@ -1,11 +1,11 @@
 {
-  "exampleCustomersSync.errors.invalidCursor": "Invalid cursor.",
-  "exampleCustomersSync.errors.invalidJson": "Invalid JSON body.",
-  "exampleCustomersSync.errors.mappingsLoadFailed": "Failed to load Example customer sync mappings.",
-  "exampleCustomersSync.errors.organizationContextRequired": "Organization context is required.",
-  "exampleCustomersSync.errors.organizationScopeMismatch": "Organization scope mismatch.",
-  "exampleCustomersSync.errors.reconcileEnqueueFailed": "Failed to enqueue Example customer sync reconciliation.",
-  "exampleCustomersSync.errors.tenantScopeMismatch": "Tenant scope mismatch.",
-  "exampleCustomersSync.errors.unauthorized": "Unauthorized",
-  "exampleCustomersSync.errors.validationFailed": "Validation failed"
+  "exampleCustomersSync.errors.invalidCursor": "光标无效。",
+  "exampleCustomersSync.errors.invalidJson": "JSON 主体无效。",
+  "exampleCustomersSync.errors.mappingsLoadFailed": "无法加载示例客户同步映射。",
+  "exampleCustomersSync.errors.organizationContextRequired": "需要组织背景。",
+  "exampleCustomersSync.errors.organizationScopeMismatch": "组织范围不匹配。",
+  "exampleCustomersSync.errors.reconcileEnqueueFailed": "无法将示例客户同步调节排入队列。",
+  "exampleCustomersSync.errors.tenantScopeMismatch": "租户范围不匹配。",
+  "exampleCustomersSync.errors.unauthorized": "未授权",
+  "exampleCustomersSync.errors.validationFailed": "验证失败"
 }

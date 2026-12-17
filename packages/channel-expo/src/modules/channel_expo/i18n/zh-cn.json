@@ -1,4 +1,4 @@
 {
-  "channel_expo.credentials.accessToken.helpText": "Only required when Expo enhanced push security is enabled for the project. Expo dashboard -> Account -> Access Tokens. Stored encrypted at rest.",
-  "channel_expo.credentials.accessToken.label": "Expo Access Token (optional)"
+  "channel_expo.credentials.accessToken.helpText": "仅当为项目启用 Expo 增强推送安全性时才需要。 Expo 仪表板 -> 帐户 -> 访问令牌。静态时加密存储。",
+  "channel_expo.credentials.accessToken.label": "世博会访问令牌（可选）"
 }

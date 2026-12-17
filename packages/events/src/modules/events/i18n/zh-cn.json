@@ -1,4 +1,4 @@
 {
-  "events.optionalRequires.workflows": "Event catalogue for workflow triggers",
-  "events.stream.transportUnavailable": "Event transport unavailable"
+  "events.optionalRequires.workflows": "工作流触发器的事件目录",
+  "events.stream.transportUnavailable": "事件传输不可用"
 }

@@ -1,8 +1,8 @@
 {
-  "encryption_keys.cli.discarded": "Discarded checkpoint {checkpointId} ({count} staged envelopes removed).",
-  "encryption_keys.cli.noBinding": "none",
-  "encryption_keys.cli.rewrap": "[encryption_keys] {mode} {kind} ({sourceProfile} → {targetProfile}): {status}, scopes={scopes}, epoch={baseEpoch}→{targetEpoch}{run}",
-  "encryption_keys.cli.rewrapRun": ", run={checkpointId}",
-  "encryption_keys.cli.status": "Run {checkpointId}: kind={kind}, status={status}, {sourceProfile} → {targetProfile}, epoch={baseEpoch}→{targetEpoch}, binding={bindingStatus}@{bindingEpoch}",
-  "encryption_keys.title": "Enterprise Cloud KMS Key Custody"
+  "encryption_keys.cli.discarded": "废弃的检查点 {checkpointId}（{count} 暂存信封已删除）。",
+  "encryption_keys.cli.noBinding": "无",
+  "encryption_keys.cli.rewrap": "[加密密钥] {mode} {kind} ({sourceProfile} → {targetProfile})：{status}，范围={scopes}，纪元={baseEpoch}→{targetEpoch}{run}",
+  "encryption_keys.cli.rewrapRun": "，运行={checkpointId}",
+  "encryption_keys.cli.status": "运行{checkpointId}：kind={kind}，status={status}，{sourceProfile}→{targetProfile}，epoch={baseEpoch}→{targetEpoch}，绑定={bindingStatus}@{bindingEpoch}",
+  "encryption_keys.title": "企业云KMS密钥托管"
 }

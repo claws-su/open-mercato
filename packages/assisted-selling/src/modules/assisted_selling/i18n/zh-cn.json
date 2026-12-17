@@ -1,10 +1,10 @@
 {
-  "assisted_selling.audit.settings.save": "Save assisted selling settings",
-  "assisted_selling.errors.conflict": "This record was changed by someone else. Reload and try again.",
-  "assisted_selling.errors.invalidInput": "Invalid input",
-  "assisted_selling.errors.invalid_store_id": "Invalid store id",
-  "assisted_selling.errors.load_failed": "Failed to load assisted selling settings.",
-  "assisted_selling.errors.save_failed": "Failed to save assisted selling settings.",
-  "assisted_selling.errors.store_not_found": "Store not found",
-  "assisted_selling.errors.unauthorized": "Unauthorized"
+  "assisted_selling.audit.settings.save": "保存辅助销售设置",
+  "assisted_selling.errors.conflict": "该记录已被其他人更改。重新加载并重试。",
+  "assisted_selling.errors.invalidInput": "输入无效",
+  "assisted_selling.errors.invalid_store_id": "商店 ID 无效",
+  "assisted_selling.errors.load_failed": "无法加载辅助销售设置。",
+  "assisted_selling.errors.save_failed": "无法保存辅助销售设置。",
+  "assisted_selling.errors.store_not_found": "未找到商店",
+  "assisted_selling.errors.unauthorized": "未授权"
 }

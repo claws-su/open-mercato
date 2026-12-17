@@ -1,3 +1,3 @@
 {
-  "wms_sales.optionalRequires.notifications": "Notify warehouse users of sales order reservation shortfalls"
+  "wms_sales.optionalRequires.notifications": "通知仓库用户销售订单预订不足"
 }
